@@ -1,0 +1,7 @@
+{
+  "name": "naIShare",
+  "description": "Local note search bridge over the naIShare CLI. Accepts JSON args like {\"query\":\"github ssh\",\"topK\":5}.",
+  "entry": "run_nagate_search.py",
+  "args": [],
+  "allow_run": true
+}
